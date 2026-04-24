@@ -1,0 +1,113 @@
+{
+  "generated_at_utc": "2026-04-24T08:41:01+00:00",
+  "source": "Yahoo Finance via yfinance",
+  "tickers": {
+    "AAPL": "3mo",
+    "MSFT": "6mo",
+    "GOOGL": "9mo",
+    "AMZN": "1y",
+    "NVDA": "2y"
+  },
+  "summary": {
+    "Rows": {
+      "AAPL": 62,
+      "MSFT": 124,
+      "GOOGL": 189,
+      "AMZN": 251,
+      "NVDA": 501
+    },
+    "First date": {
+      "AAPL": "2026-01-26",
+      "MSFT": "2025-10-24",
+      "GOOGL": "2025-07-24",
+      "AMZN": "2025-04-24",
+      "NVDA": "2024-04-24"
+    },
+    "Last date": {
+      "AAPL": "2026-04-23",
+      "MSFT": "2026-04-23",
+      "GOOGL": "2026-04-23",
+      "AMZN": "2026-04-23",
+      "NVDA": "2026-04-23"
+    },
+    "Mean Close": {
+      "AAPL": "Ticker\nAAPL    261.54\ndtype: float64",
+      "MSFT": "Ticker\nMSFT    443.69\ndtype: float64",
+      "GOOGL": "Ticker\nGOOGL    280.79\ndtype: float64",
+      "AMZN": "Ticker\nAMZN    222.09\ndtype: float64",
+      "NVDA": "Ticker\nNVDA    147.69\ndtype: float64"
+    },
+    "Std Close": {
+      "AAPL": "Ticker\nAAPL    8.31\ndtype: float64",
+      "MSFT": "Ticker\nMSFT    48.92\ndtype: float64",
+      "GOOGL": "Ticker\nGOOGL    44.8\ndtype: float64",
+      "AMZN": "Ticker\nAMZN    14.72\ndtype: float64",
+      "NVDA": "Ticker\nNVDA    31.71\ndtype: float64"
+    },
+    "Min Close": {
+      "AAPL": "Ticker\nAAPL    246.63\ndtype: float64",
+      "MSFT": "Ticker\nMSFT    356.77\ndtype: float64",
+      "GOOGL": "Ticker\nGOOGL    188.7\ndtype: float64",
+      "AMZN": "Ticker\nAMZN    184.42\ndtype: float64",
+      "NVDA": "Ticker\nNVDA    79.63\ndtype: float64"
+    },
+    "Max Close": {
+      "AAPL": "Ticker\nAAPL    277.86\ndtype: float64",
+      "MSFT": "Ticker\nMSFT    539.83\ndtype: float64",
+      "GOOGL": "Ticker\nGOOGL    343.45\ndtype: float64",
+      "AMZN": "Ticker\nAMZN    255.36\ndtype: float64",
+      "NVDA": "Ticker\nNVDA    207.02\ndtype: float64"
+    },
+    "Avg daily return %": {
+      "AAPL": "Ticker\nAAPL    0.127\ndtype: float64",
+      "MSFT": "Ticker\nMSFT   -0.167\ndtype: float64",
+      "GOOGL": "Ticker\nGOOGL    0.319\ndtype: float64",
+      "AMZN": "Ticker\nAMZN    0.144\ndtype: float64",
+      "NVDA": "Ticker\nNVDA    0.231\ndtype: float64"
+    },
+    "Volatility (std of daily returns) %": {
+      "AAPL": "Ticker\nAAPL    1.64\ndtype: float64",
+      "MSFT": "Ticker\nMSFT    1.838\ndtype: float64",
+      "GOOGL": "Ticker\nGOOGL    1.796\ndtype: float64",
+      "AMZN": "Ticker\nAMZN    1.936\ndtype: float64",
+      "NVDA": "Ticker\nNVDA    3.059\ndtype: float64"
+    }
+  },
+  "kpi": {
+    "Completeness": {
+      "AAPL": 0.9844,
+      "MSFT": 0.9769,
+      "GOOGL": 0.9821,
+      "AMZN": 0.9808,
+      "NVDA": 0.9799
+    },
+    "Latency": {
+      "AAPL": 0.8,
+      "MSFT": 0.8,
+      "GOOGL": 0.8,
+      "AMZN": 0.8,
+      "NVDA": 0.8
+    },
+    "Accuracy": {
+      "AAPL": 1.0,
+      "MSFT": 1.0,
+      "GOOGL": 1.0,
+      "AMZN": 1.0,
+      "NVDA": 1.0
+    },
+    "Consistency": {
+      "AAPL": 0.5,
+      "MSFT": 0.5,
+      "GOOGL": 0.5,
+      "AMZN": 0.5,
+      "NVDA": 0.5
+    },
+    "Overall": {
+      "AAPL": 0.8211,
+      "MSFT": 0.8192,
+      "GOOGL": 0.8205,
+      "AMZN": 0.8202,
+      "NVDA": 0.82
+    }
+  }
+}
